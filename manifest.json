@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Cyber Compass",
+  "version": "0.1",
+  "description": "Helping users navigate online risks and scams.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab"
+  ]
+}
